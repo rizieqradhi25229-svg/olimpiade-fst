@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard Admin</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f4f4;
+}
+
+.sidebar{
+    width:220px;
+    height:100vh;
+    background:#002244;
+    position:fixed;
+    color:white;
+    padding:20px;
+}
+
+.sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.sidebar ul li{
+    margin:20px 0;
+}
+
+.sidebar ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.content{
+    margin-left:260px;
+    padding:20px;
+}
+
+.card-container{
+    display:flex;
+    gap:20px;
+}
+
+.card{
+    flex:1;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:white;
+}
+
+table th, table td{
+    border:1px solid #ccc;
+    padding:10px;
+}
+
+table th{
+    background:#003366;
+    color:white;
+}
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+
+<h2>ADMIN</h2>
+
+<ul>
+<li><a href="#">Dashboard</a></li>
+<li><a href="#">Data Peserta</a></li>
+<li><a href="#">Verifikasi</a></li>
+<li><a href="#">Laporan</a></li>
+<li><a href="#">Logout</a></li>
+</ul>
+
+</div>
+
+<div class="content">
+
+<h2>DAFTAR PESERTA</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Jumlah Pendaftar</h3>
+<p>120</p>
+</div>
+
+<div class="card">
+<h3>Sudah Diverifikasi</h3>
+<p>80</p>
+</div>
+
+<div class="card">
+<h3>Menunggu Verifikasi</h3>
+<p>40</p>
+</div>
+
+</div>
+
+<input type="text" placeholder="Cari Nama, Sekolah, Email" style="width:100%;padding:10px;margin-top:20px;">
+
+<table>
+<tr>
+<th>Nama Lengkap</th>
+<th>Email</th>
+<th>Sekolah</th>
+<th>Status</th>
+<th>Edit</th>
+</tr>
+
+<tr>
+<td>Budi Santoso</td>
+<td>budi@gmail.com</td>
+<td>SMA 1 Ambon</td>
+<td>Menunggu</td>
+<td>Edit</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>

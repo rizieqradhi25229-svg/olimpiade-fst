@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard Peserta</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f4f4;
+}
+
+.sidebar{
+    width:220px;
+    height:100vh;
+    background:#002244;
+    position:fixed;
+    color:white;
+    padding:20px;
+}
+
+.sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.sidebar ul li{
+    margin:20px 0;
+}
+
+.sidebar ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.content{
+    margin-left:260px;
+    padding:20px;
+}
+
+.form{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 20px;
+    background:green;
+    color:white;
+    border:none;
+}
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+
+<h2>PESERTA</h2>
+
+<ul>
+<li><a href="#">Dashboard</a></li>
+<li><a href="#">Pendaftaran</a></li>
+<li><a href="#">Status</a></li>
+<li><a href="#">Logout</a></li>
+</ul>
+
+</div>
+
+<div class="content">
+
+<div class="form">
+
+<h2>FORMULIR PENDAFTARAN</h2>
+
+<input type="text" placeholder="Nama Lengkap">
+<input type="email" placeholder="Email">
+<input type="text" placeholder="Alamat Lengkap">
+<input type="text" placeholder="Nomor HP">
+<input type="text" placeholder="Asal Sekolah">
+<input type="file">
+
+<button>Simpan Data</button>
+
+</div>
+
+</div>
+
+</body>
+</html>
